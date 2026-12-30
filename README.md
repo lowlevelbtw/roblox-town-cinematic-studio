@@ -6,7 +6,7 @@
 
 **Plan the story. Direct the scenes. Build the video.**
 
-An open-source Agent Skill for creating cinematic stories in Roblox — from the first idea to a practical production plan and post-production workflow.
+An open-source Agent Skill for creating cinematic stories in Roblox, from the first story idea through editing and final review.
 
 [![Version](https://img.shields.io/badge/version-0.2.0-blue)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -21,9 +21,9 @@ Created and maintained by **RITVIK** · [Brand guide](assets/brand/brand-guide.m
 
 ## What is this?
 
-**Roblox Town Cinematic Studio** gives an AI assistant a structured way to help you make Roblox town, roleplay, and animated stories.
+Making a short Roblox story takes more than writing dialogue. You also need to know where the scene happens, what the characters do, where the camera goes and whether you can actually record it with your setup.
 
-Use it to:
+Roblox Town Cinematic Studio gives your AI assistant a structured production workflow for Roblox town, roleplay and animated stories. Use it to:
 
 - Find and improve story ideas.
 - Write scripts with clear hooks, conflict, and endings.
@@ -36,7 +36,7 @@ It is a **director and production workflow**, not a Roblox recording app or a st
 
 ## Quick start
 
-You only need to do three things.
+Install the skill, tell the assistant what you want to make, then choose the next production step.
 
 ### 1. Install the skill
 
@@ -126,7 +126,7 @@ These are different decisions. A production method describes **where the scene c
 
 ## From idea to finished video
 
-A typical project follows this order:
+A typical production moves through six stages. At each one, you can review the result before approving the next:
 
 1. **Concept** — choose a clear premise, character goal, conflict, and payoff.
 2. **Script** — write the story and dialogue.
