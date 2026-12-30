@@ -203,10 +203,10 @@ that genuinely need my input.
 | Folder | What you will find |
 |---|---|
 | `skills/roblox-town-director/` | The canonical skill instructions and supporting files. |
-| `references/` | Storytelling, cinematic direction, production, editing, voice, and technical guidance. |
-| `templates/` | Reusable production packets, outlines, task plans, and manifests. |
+| [`references/`](skills/roblox-town-director/references/) | Storytelling, cinematic direction, production, editing, voice, and technical guidance. |
+| [`templates/`](skills/roblox-town-director/templates/) | Reusable production packets, outlines, task plans, and manifests. |
 | `examples/` | Example projects and prompt patterns. |
-| `scripts/` | Tools for voice processing, captions, production state, video assembly, and visual checks. |
+| [`scripts/`](skills/roblox-town-director/scripts/) | Tools for voice processing, captions, production state, video assembly, and visual checks. |
 | `integrations/` | Setup instructions for supported AI assistants and environments. |
 | `assets/` | Brand identity and project showcase assets. |
 
