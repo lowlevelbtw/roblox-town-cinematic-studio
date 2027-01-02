@@ -76,3 +76,22 @@ For emotional drama, build the same chain around a recurring object or gesture; 
 For each eligible reference pair, deliver: evidence and limitations; premise in one sentence; opening frame and 0–3s comprehension; visual cause/action/reaction; each demonstrated escalation; relationship/prop/setting continuity; camera/lighting choices; caption/sound function; final answer or cliffhanger; title/promise matching; possible confounds; and one testable original adaptation. For unavailable playback mark visual timecoded columns **NOT OBSERVED**. If transcript timing and positive runtime are available, timecode only spoken narrative milestones and identify the transcript source; do not label them as shots. Reject fake precision and claims that a given style ensures virality.
 
 Try the original [promise-stairs beat board](../examples/promise-stairs-beat-board.md) as a worked planning example. It is not a rendered or audience-tested film.
+
+## 6. Visual finish and creative quality gate
+
+For a cinematic 3D request, **an animatic is internal blocking evidence, not a finished visual example**. A successful FFmpeg export, a frame sheet or a volume of test cases cannot establish aesthetic quality. A polished 2D project can be appropriate only when that visual medium is actually requested.
+
+Before investing in the full cut, render one representative hero frame and one contrasting reaction or wider frame using the intended assets and lighting. Inspect the actual pixels at full size and at phone scale; review a short moving shot once the look is established. If the rendering engine or character rig is unavailable, disclose the constraint; do not substitute flat vector shapes and call it cinematic.
+
+| Check | Evidence required for a pass |
+| --- | --- |
+| Character design and acting | Original recognizable silhouette, expressive face/body pose, readable gaze and hand action; hair, clothing and props have intentional shape and surface detail. |
+| Space and depth | Genuine spatial staging for 3D requests, coherent perspective, contact shadows, clear foreground/midground/background, believable object placement and scale. |
+| Lighting and materials | Motivated key/fill or ambient light, separation from background, controlled contrast, tactile surfaces; no uniform plastic sheen, noisy bloom or random decorative effects. |
+| Composition and visual storytelling | One focal action, readable rule/stakes without explanatory text, intentional camera height and shot size, no awkward crop or limb/prop collision. |
+| Continuity and motion | Inspect real playback; lock identity, wardrobe, scene geography and prop state; check anticipation, action, reaction, settle, and absence of distracting morphs or flicker. |
+| Independent creative review | A fresh-context reviewer receives the actual frames and clip (not the expected answer), identifies subject/action/stakes, and lists specific visual flaws. Record medium, sample times, unresolved issues and verdict. |
+
+Statuses: **BLOCKING ONLY**, **LOOK TEST**, **REVISION REQUIRED**, **CREATIVE REVIEW NOT PERFORMED**, or **CREATIVE REVIEW PASSED**. These are separate from technical pipeline status. A rejected look cannot be upgraded by passing more codec checks. Revise design, composition or production route and re-evaluate instead. A still can pass a still-image review but cannot establish animation quality. Never claim approval from a reviewer who only read the prompt; actual viewer retention or conversion requires real analytics.
+
+When the creator rejects a look, preserve the technical receipt but mark the creative result rejected; use their specific feedback as the next acceptance constraint. Do not confuse an illustrative thumbnail, synthetic rig or external Blender render with footage captured in Roblox Studio. Use original staging, licensed assets and permitted audio, not a creator's distinctive character, sequence or protected soundtrack.
