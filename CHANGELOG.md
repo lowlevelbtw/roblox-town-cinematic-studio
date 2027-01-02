@@ -4,6 +4,9 @@ All notable changes to `roblox-town-cinematic-studio` / `roblox-town-director` a
 
 ## [Unreleased]
 
+- Separate technical export validation from creative finish; require actual 3D look tests, motion review and specific visual evidence for finished cinematic requests. Treat a rejected look as blocking-only evidence.
+- Route direct reviews of opening, captions and the creator’s own channel performance to the reference-led workflow.
+
 - Added a reference-led reel study and creative direction workflow with evidence boundaries, age-matched comparisons, original world-rule and character agency planning, and opening, continuity, caption and payoff checks.
 - Added a local reel-comparison ledger template, descriptive cohort checker and synthetic regression coverage. No network scraping, retention predictions or claims of live video analysis.
 - Added five creative evaluation scenarios (not run); aligned caption and editing guidance with semantic readability and motivated rhythm.
