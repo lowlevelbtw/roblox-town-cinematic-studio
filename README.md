@@ -69,6 +69,7 @@ idea and explain how I could produce it.
 
 - [Skill instructions](skills/roblox-town-director/SKILL.md)
 - [Production workflow](skills/roblox-town-director/references/production-workflow.md)
+- [Reel study and story direction](skills/roblox-town-director/references/reel-study-and-direction.md)
 - [Setup for different AI assistants](integrations/agent-skills-cli.md)
 - [Examples](examples/)
 
