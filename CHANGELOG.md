@@ -2,6 +2,12 @@
 
 All notable changes to `roblox-town-cinematic-studio` / `roblox-town-director` are documented in this file.
 
+## [Unreleased]
+
+- Added a reference-led reel study and creative direction workflow with evidence boundaries, age-matched comparisons, original world-rule and character agency planning, and opening, continuity, caption and payoff checks.
+- Added a local reel-comparison ledger template, descriptive cohort checker and synthetic regression coverage. No network scraping, retention predictions or claims of live video analysis.
+- Added five creative evaluation scenarios (not run); aligned caption and editing guidance with semantic readability and motivated rhythm.
+
 ## [0.2.0] - 2026-11-23
 *Built on frozen `v0.1.1` RC6 baseline on feature branch `feature/one-prompt-autopilot-v0.2.0`.*
 
