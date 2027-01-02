@@ -4,6 +4,9 @@ All notable changes to `roblox-town-cinematic-studio` / `roblox-town-director` a
 
 ## [Unreleased]
 
+- Added decoded-frame opening and cut contact sheets with explicit later payoff sampling, aspect-ratio handling and nine real-media regressions; semantic review remains unperformed until actual inspection.
+- Separate local paired critique from published cohort rankings; require visible evidence of the ending and record guided planning tests and failed visual looks honestly.
+
 - Separate technical export validation from creative finish; require actual 3D look tests, motion review and specific visual evidence for finished cinematic requests. Treat a rejected look as blocking-only evidence.
 - Route direct reviews of opening, captions and the creator’s own channel performance to the reference-led workflow.
 
