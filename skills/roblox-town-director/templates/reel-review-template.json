@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "cohort": {
+    "platform": "youtube",
+    "creator": "example-creator",
+    "format": "short",
+    "purpose": "story",
+    "series": "standalone",
+    "observed_on": "2027-01-02",
+    "min_age_days": 7,
+    "max_age_days": 14,
+    "min_posts": 5
+  },
+  "posts": [
+    {
+      "source_url": "https://example.invalid/post/a",
+      "post_id": "example-a",
+      "platform": "youtube",
+      "creator": "example-creator",
+      "format": "short",
+      "purpose": "story",
+      "series": "standalone",
+      "published_on": null,
+      "observed_on": "2027-01-02",
+      "views": null,
+      "views_rounded": null,
+      "pinned": null,
+      "duration_seconds": null,
+      "evidence": "thumbnail",
+      "observations": ["Replace this synthetic example with directly observable facts."],
+      "hypotheses": [],
+      "unknowns": ["Publication date, actual playback, retention and analytics."],
+      "timecoded_beats": []
+    }
+  ]
+}
