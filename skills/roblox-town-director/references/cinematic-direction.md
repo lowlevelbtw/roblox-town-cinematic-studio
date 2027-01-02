@@ -26,7 +26,7 @@ Every camera placement must serve tension, spatial geography, point of view, or 
 
 ## 4. Shot Transitions, Sound & Subtitle Synchronization
 
-- **Purposeful Transitions:** Use **hard cuts on action** for momentum, **L-cuts / J-cuts** (audio leading or trailing the picture cut by `0.2–0.5s`) to smooth scene shifts, **match cuts** on visual motifs (e.g., red smoke to red warning light), and brief **blackout or `0.5–0.7s` silence drops** before major twists. Avoid random flashy transitions that break spatial immersion.
+- **Purposeful Transitions:** Use **hard cuts on action** for momentum, **L-cuts / J-cuts** (audio leading or trailing the picture cut by `0.2–0.5s`) to smooth scene shifts, **match cuts** on visual motifs (e.g., red smoke to red warning light), and a motivated pause or brief silence before a major twist when it improves comprehension. Avoid random flashy transitions that break spatial immersion.
 - **Coherent Subtitle & Sound Sync:** Group burned-in captions into **complete, natural semantic clauses** (never disconnected 1–2 word orphan fragments that break sentence meaning). Align caption entry/exit with speaker changes and beat cuts, and verify line wrapping against `9:16` / `16:9` safe-zone margins on a test frame.
 
 ## 5. 4-Part Continuity System (Stage G)
@@ -41,3 +41,5 @@ Every camera placement must serve tension, spatial geography, point of view, or 
 - **Prop-State Visual Truth:** When narration or dialogue highlights a physical detail or contrast (e.g., a torn/broken prop vs. a brand-new replacement, or a readable note), show it visually via distinct prop geometry or a dedicated close-up insert—never reuse the identical intact prop model across both states.
 - **Flashback & Time-Jump Differentiation:** Separate past flashbacks from present scenes using at least two clear cues (lighting/color-grade shift, ambient sound shift such as rain or room tone, and a purposeful transition) so viewers never confuse timelines.
 - **Distinct Character Silhouettes & Faces:** Differentiate characters speaking or standing in the same frame with distinct hairstyles, accessories, or facial features—never clone the identical face/head mesh and recolor only the shirt.
+
+- **Opening and boundary review:** On actual footage inspect frames at 0, 0.5, 1, 2 and 3 seconds (where within the clip) and around shot boundaries. A scene-midpoint contact sheet can support composition review, but cannot establish motion, caption timing, or causal action; play the actual cut for those checks. If playback is unavailable, report that limitation.
